@@ -54,7 +54,7 @@ Interested in **Data Analytics, Data Science, Data Engineering and AI**, with ad
 
 ## 🚀 Featured Projects
 
-📚 **[Biblioteca API — Pega e Lê](https://github.com/alexiakags)**  
+📚 **[Biblioteca API - Pega e Lê](https://github.com/alexiakags)**  
 REST API built with C#, .NET, EF Core and PostgreSQL, featuring layered architecture, business rules and automated tests.
 
 🎵 **[YouTube Downloader](https://github.com/alexiakags/YouTube-Downloader)**  
@@ -63,7 +63,7 @@ Cross-platform Python desktop application with CustomTkinter, FFmpeg, asynchrono
 🐞 **Computer Vision & Machine Learning**  
 Ongoing academic research on insect counting and potential species identification using computer vision and machine learning.
 
-🌱 **[Astriflores — Website & Donation Platform](https://github.com/alexiakags/site-astriflores)**  
+🌱 **[Astriflores - Website & Donation Platform](https://github.com/alexiakags/site-astriflores)**  
 Website developed for a local organization using React, JavaScript and Vite.
 
 ## 🏆 Beyond Code
@@ -77,10 +77,6 @@ Website developed for a local organization using React, JavaScript and Vite.
 ---
 
 <div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=alexiakags&show_icons=true&hide_border=true&bg_color=0D1117&title_color=F4A7C5&icon_color=C792EA&text_color=E6EDF3&rank_icon=github" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=alexiakags&layout=compact&hide_border=true&bg_color=0D1117&title_color=F4A7C5&text_color=E6EDF3" />
 
 🌷 *Always learning and building.*
 

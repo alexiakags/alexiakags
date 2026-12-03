@@ -1,13 +1,11 @@
 
 <div align="center">
 
-# Hi, I'm Alexia! 💗
-
+# Hi, I'm Aléxia! 💗
 ### Computer Science Student @ UFV
-
 **Data & AI | Software Engineering**
 
-Exploring the intersection of data, artificial intelligence and software development.
+Exploring data, artificial intelligence and software development.
 
 <a href="https://github.com/alexiakags">
   <img src="https://img.shields.io/badge/GitHub-alexiakags-181717?style=flat-square&logo=github" />
@@ -22,15 +20,9 @@ Exploring the intersection of data, artificial intelligence and software develop
 
 ## 👩🏻‍💻 About Me
 
-I'm a Computer Science student at **Universidade Federal de Viçosa (UFV)**, Brazil, interested in **Data Science, Artificial Intelligence and Data Engineering**.
+Computer Science student at **Universidade Federal de Viçosa (UFV)**, Brazil, expected to graduate in 2027.
 
-I also enjoy Software Engineering, backend development and building practical applications to solve real-world problems.
-
-- 🎓 Computer Science undergraduate — Expected graduation: 2027
-- 📊 Interested in Data Analytics, Data Science and Data Engineering
-- 🤖 Exploring AI, Machine Learning and Computer Vision
-- 💻 Experience with backend development, REST APIs and software testing
-- 🌱 Always learning and building new projects
+Interested in **Data Analytics, Data Science, Data Engineering and AI**, with additional experience in backend development, REST APIs and software testing.
 
 ## 🛠️ Technologies
 
@@ -54,7 +46,6 @@ I also enjoy Software Engineering, backend development and building practical ap
 **Tools**
 
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" />
 <img src="https://img.shields.io/badge/NUnit-25A162?style=for-the-badge" />
 <img src="https://img.shields.io/badge/Insomnia-4000BF?style=for-the-badge&logo=insomnia&logoColor=white" />
@@ -63,21 +54,17 @@ I also enjoy Software Engineering, backend development and building practical ap
 
 ## 🚀 Featured Projects
 
-📚 **[Biblioteca API - Pega e Lê](https://github.com/alexiakags)**
+📚 **[Biblioteca API — Pega e Lê](https://github.com/alexiakags)**  
+REST API built with C#, .NET, EF Core and PostgreSQL, featuring layered architecture, business rules and automated tests.
 
-REST API developed with C#, .NET, Entity Framework Core and PostgreSQL, featuring business rules, layered architecture and automated tests.
+🎵 **[YouTube Downloader](https://github.com/alexiakags/YouTube-Downloader)**  
+Cross-platform Python desktop application with CustomTkinter, FFmpeg, asynchronous processing and automated tests.
 
-🎵 **[YouTube Downloader](https://github.com/alexiakags/YouTube-Downloader)**
+🐞 **Computer Vision & Machine Learning**  
+Ongoing academic research on insect counting and potential species identification using computer vision and machine learning.
 
-Cross-platform desktop application built with Python and CustomTkinter, featuring modular architecture, FFmpeg integration, asynchronous processing and automated tests.
-
-🐞 **Computer Vision & Machine Learning**
-
-Ongoing academic research exploring computer vision and machine learning for insect counting and potential species identification through images.
-
-🌱 **[Astriflores - Institutional Website](https://github.com/alexiakags/site-astriflores)**
-
-Institutional website and donation platform developed with React, JavaScript and Vite.
+🌱 **[Astriflores — Website & Donation Platform](https://github.com/alexiakags/site-astriflores)**  
+Website developed for a local organization using React, JavaScript and Vite.
 
 ## 🏆 Beyond Code
 
@@ -95,8 +82,6 @@ Institutional website and donation platform developed with React, JavaScript and
 
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=alexiakags&layout=compact&hide_border=true&bg_color=0D1117&title_color=F4A7C5&text_color=E6EDF3" />
 
-### 🌷 Learning, building and growing.
-
-*Turning curiosity into technology, one project at a time.*
+🌷 *Always learning and building.*
 
 </div>

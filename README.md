@@ -63,11 +63,11 @@ I also enjoy Software Engineering, backend development and building practical ap
 
 ## 🚀 Featured Projects
 
-📚 **[Biblioteca API — Pega e Lê](https://github.com/alexiakags)**
+📚 **[Biblioteca API - Pega e Lê](https://github.com/alexiakags)**
 
 REST API developed with C#, .NET, Entity Framework Core and PostgreSQL, featuring business rules, layered architecture and automated tests.
 
-🎵 **[YT Downloader](https://github.com/alexiakags/YouTube-Downloader)**
+🎵 **[YouTube Downloader](https://github.com/alexiakags/YouTube-Downloader)**
 
 Cross-platform desktop application built with Python and CustomTkinter, featuring modular architecture, FFmpeg integration, asynchronous processing and automated tests.
 
@@ -75,7 +75,7 @@ Cross-platform desktop application built with Python and CustomTkinter, featurin
 
 Ongoing academic research exploring computer vision and machine learning for insect counting and potential species identification through images.
 
-🌱 **[Astriflores — Institutional Website](https://github.com/alexiakags/site-astriflores)**
+🌱 **[Astriflores - Institutional Website](https://github.com/alexiakags/site-astriflores)**
 
 Institutional website and donation platform developed with React, JavaScript and Vite.
 

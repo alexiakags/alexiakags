@@ -1,7 +1,7 @@
 
 <div align="center">
 
-# Hi, I'm Aléxia! 💗
+# Hi, I'm Alexia! 💗
 
 ### Computer Science Student @ UFV
 

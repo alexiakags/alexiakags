@@ -54,7 +54,7 @@ Interested in **Data Analytics, Data Science, Data Engineering and AI**, with ad
 
 ## 🚀 Featured Projects
 
-📚 **[Biblioteca API - Pega e Lê](https://github.com/alexiakags)**  
+📚 **[Biblioteca API - Pega e Lê](https://github.com/alexiakags/Biblioteca-API)**  
 REST API built with C#, .NET, EF Core and PostgreSQL, featuring layered architecture, business rules and automated tests.
 
 🎵 **[YouTube Downloader](https://github.com/alexiakags/YouTube-Downloader)**  

@@ -69,7 +69,6 @@ Website developed for a local organization using React, JavaScript and Vite.
 ## 🏆 Beyond Code
 
 - 🥈 2nd Place — Groove UFV Ideathon
-- 💻 5th Place among 60 teams — Maratona Mineira de Programação
 - 🏅 Top 6 Finalist — TecFacil / Sebrae Liga Jovem
-- 🤝 Mentor — Manna Team / Technovation
+- 🤝 Mentor — Manna Team / Technovation Girls
 - 📚 Teaching Assistant — Algorithms and Data Structures II
